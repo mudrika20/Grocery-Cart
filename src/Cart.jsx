@@ -129,3 +129,4 @@ const Cart = () => {
 }
 export default Cart
 //add all API calls in seperate file called api.jsx nd call from main
+//TODO: Revise what is the difference between function reference and function call

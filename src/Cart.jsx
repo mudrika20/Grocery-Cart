@@ -111,7 +111,7 @@ const Cart = () => {
                 {groceryItemList.map((u) => 
                 <>
                     <li>{u}</li>
-                    <button onClick={onMinusQuantity(u)}>➖</button>
+                    <button onClick={() => onMinusQuantity(u)}>➖</button>
                     <h3>{quantity}</h3>
                     <button onClick={() => setQuantity(prev=>prev+1)}>➕</button>
                     <button onClick={() => onClickPurchasedButton(u)} style={{color:`${toggle%2!==0?"green":"red"}`}}>PURCHASE</button>
@@ -129,3 +129,4 @@ const Cart = () => {
 }
 export default Cart
 //add all API calls in seperate file called api.jsx nd call from main
+//TODO: Revise what is the difference between function reference and function call
